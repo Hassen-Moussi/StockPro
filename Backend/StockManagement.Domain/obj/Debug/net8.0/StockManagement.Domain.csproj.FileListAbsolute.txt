@@ -1,0 +1,11 @@
+C:\Hassen\StockManagement\StockManagement.Domain\bin\Debug\net8.0\StockManagement.Domain.deps.json
+C:\Hassen\StockManagement\StockManagement.Domain\bin\Debug\net8.0\StockManagement.Domain.dll
+C:\Hassen\StockManagement\StockManagement.Domain\bin\Debug\net8.0\StockManagement.Domain.pdb
+C:\Hassen\StockManagement\StockManagement.Domain\obj\Debug\net8.0\StockManagement.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Hassen\StockManagement\StockManagement.Domain\obj\Debug\net8.0\StockManagement.Domain.AssemblyInfoInputs.cache
+C:\Hassen\StockManagement\StockManagement.Domain\obj\Debug\net8.0\StockManagement.Domain.AssemblyInfo.cs
+C:\Hassen\StockManagement\StockManagement.Domain\obj\Debug\net8.0\StockManagement.Domain.csproj.CoreCompileInputs.cache
+C:\Hassen\StockManagement\StockManagement.Domain\obj\Debug\net8.0\StockManagement.Domain.dll
+C:\Hassen\StockManagement\StockManagement.Domain\obj\Debug\net8.0\refint\StockManagement.Domain.dll
+C:\Hassen\StockManagement\StockManagement.Domain\obj\Debug\net8.0\StockManagement.Domain.pdb
+C:\Hassen\StockManagement\StockManagement.Domain\obj\Debug\net8.0\ref\StockManagement.Domain.dll

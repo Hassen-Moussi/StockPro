@@ -1,0 +1,17 @@
+C:\Hassen\StockManagement\StockManagement.Infrastructure\bin\Debug\net8.0\StockManagement.Infrastructure.deps.json
+C:\Hassen\StockManagement\StockManagement.Infrastructure\bin\Debug\net8.0\StockManagement.Infrastructure.dll
+C:\Hassen\StockManagement\StockManagement.Infrastructure\bin\Debug\net8.0\StockManagement.Infrastructure.pdb
+C:\Hassen\StockManagement\StockManagement.Infrastructure\bin\Debug\net8.0\StockManagement.Application.dll
+C:\Hassen\StockManagement\StockManagement.Infrastructure\bin\Debug\net8.0\StockManagement.Domain.dll
+C:\Hassen\StockManagement\StockManagement.Infrastructure\bin\Debug\net8.0\StockManagement.Application.pdb
+C:\Hassen\StockManagement\StockManagement.Infrastructure\bin\Debug\net8.0\StockManagement.Domain.pdb
+C:\Hassen\StockManagement\StockManagement.Infrastructure\obj\Debug\net8.0\StockManagement.Infrastructure.csproj.AssemblyReference.cache
+C:\Hassen\StockManagement\StockManagement.Infrastructure\obj\Debug\net8.0\StockManagement.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Hassen\StockManagement\StockManagement.Infrastructure\obj\Debug\net8.0\StockManagement.Infrastructure.AssemblyInfoInputs.cache
+C:\Hassen\StockManagement\StockManagement.Infrastructure\obj\Debug\net8.0\StockManagement.Infrastructure.AssemblyInfo.cs
+C:\Hassen\StockManagement\StockManagement.Infrastructure\obj\Debug\net8.0\StockManagement.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Hassen\StockManagement\StockManagement.Infrastructure\obj\Debug\net8.0\StockMan.D7A1E52F.Up2Date
+C:\Hassen\StockManagement\StockManagement.Infrastructure\obj\Debug\net8.0\StockManagement.Infrastructure.dll
+C:\Hassen\StockManagement\StockManagement.Infrastructure\obj\Debug\net8.0\refint\StockManagement.Infrastructure.dll
+C:\Hassen\StockManagement\StockManagement.Infrastructure\obj\Debug\net8.0\StockManagement.Infrastructure.pdb
+C:\Hassen\StockManagement\StockManagement.Infrastructure\obj\Debug\net8.0\ref\StockManagement.Infrastructure.dll
